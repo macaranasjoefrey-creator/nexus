@@ -1,0 +1,6 @@
+{
+  "name": "NexusDesk Remote Control",
+  "description": "Self-hosted low-latency WebRTC remote desktop controller, device fleet manager, and security audit console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
